@@ -1,0 +1,2 @@
+'FB.ordinary_moves_equiv' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'FB.ordinary_mate_sound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

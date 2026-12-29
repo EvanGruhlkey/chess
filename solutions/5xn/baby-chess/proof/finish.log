@@ -1,0 +1,4 @@
+'FB.finish' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'FB.BabyChessDraw' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'FB.BabyChessNoForcedMate' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'FB.BabyChessOrdinaryDraw' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

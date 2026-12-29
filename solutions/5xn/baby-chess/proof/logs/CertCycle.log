@@ -1,0 +1,5 @@
+'FB.cycleSafe' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+
+real	1m16.907s
+user	1m16.062s
+sys	0m0.623s

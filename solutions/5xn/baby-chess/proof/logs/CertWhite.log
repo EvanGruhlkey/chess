@@ -1,0 +1,5 @@
+'FB.whiteSafe' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+
+real	3m50.716s
+user	3m47.933s
+sys	0m2.047s

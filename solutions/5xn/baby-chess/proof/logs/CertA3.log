@@ -1,0 +1,5 @@
+'FB.a3Safe' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+
+real	3m6.200s
+user	3m4.617s
+sys	0m1.333s

@@ -1,0 +1,5 @@
+'FB.sixSafe' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+
+real	5m29.902s
+user	5m27.963s
+sys	0m1.299s

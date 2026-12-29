@@ -13,8 +13,9 @@ without exploring every reachable position?
 | ------------------------------ | --------------- |
 | [1×n](solutions/1xn/README.md) | 2/2             |
 | [2×n](solutions/2xn/README.md) | 4/4             |
-| 3×n                            | 0               |
-| [4×n](solutions/4xn/README.md) | 1/2             |
+| [3×n](solutions/3xn/README.md) | 1/1             |
+| [4×n](solutions/4xn/README.md) | 2/2             |
+| [5×n](solutions/5xn/README.md) | 1/1             |
 | ⋮                              | ⋮               |
 | 8×n                            | 0               |
 
@@ -36,12 +37,24 @@ Each player starts with a king and one additional piece.
 | [King + Bishop](solutions/2xn/bishop/README.md) | $n \geq 3$    | Draw    | Proven |
 | [King + Queen](solutions/2xn/queen/README.md)   | $n \geq 3$    | Draw    | Proven |
 
+### 3×n Variants
+
+| Variant | Original Board | Outcome | Status |
+| --- | --- | --- | --- |
+| [Knight Court Chess](solutions/3xn/knight-court/README.md) | 3×3 | Draw | Proven |
+
 ### 4×n Variants
 
 | Variant | Original Board | Outcome | Status |
 | --- | --- | --- | --- |
 | [Glimne’s Microchess](solutions/4xn/microchess/README.md) | 4×5 | Draw | Proven |
 | [Silverman’s Chess](solutions/4xn/silverman/README.md) | 4×5 | Draw | Proven |
+
+### 5×n Variants
+
+| Variant | Original Board | Outcome | Status |
+| --- | --- | --- | --- |
+| [Baby Chess](solutions/5xn/baby-chess/README.md) | 5×5 | Draw | Proven |
 
 Individual variants are solved for their specified starting positions.
 

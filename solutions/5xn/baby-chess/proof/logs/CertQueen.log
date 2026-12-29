@@ -1,0 +1,5 @@
+'FB.queenSafe' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+
+real	1m22.402s
+user	1m21.181s
+sys	0m0.479s

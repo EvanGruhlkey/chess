@@ -1,0 +1,5 @@
+'FB.bishopSafe' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+
+real	1m5.022s
+user	1m3.970s
+sys	0m0.406s

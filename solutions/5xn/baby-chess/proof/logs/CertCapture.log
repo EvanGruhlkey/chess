@@ -1,0 +1,5 @@
+'FB.captureSafe' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+
+real	2m20.271s
+user	2m19.062s
+sys	0m1.044s

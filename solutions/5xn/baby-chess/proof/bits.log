@@ -1,0 +1,4 @@
+'FB.mask_bit' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'FB.putWord_same' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'FB.putWord_other' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'FB.material_guards_do_not_change_moves' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

@@ -1,0 +1,5 @@
+'FB.case7Safe' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+
+real	4m36.806s
+user	4m32.803s
+sys	0m2.674s

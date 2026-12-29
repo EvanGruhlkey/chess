@@ -1,0 +1,5 @@
+'FB.knightSafe' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+
+real	5m27.186s
+user	5m22.576s
+sys	0m3.486s

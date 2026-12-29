@@ -1,0 +1,5 @@
+'FB.pushSafe' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+
+real	2m21.326s
+user	2m18.877s
+sys	0m0.859s

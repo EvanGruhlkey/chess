@@ -1,0 +1,5 @@
+'FB.parentSafe' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+
+real	4m11.184s
+user	4m7.774s
+sys	0m2.693s

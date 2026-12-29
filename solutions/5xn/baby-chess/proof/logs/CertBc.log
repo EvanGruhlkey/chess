@@ -1,0 +1,5 @@
+'FB.bcSafe' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+
+real	1m3.082s
+user	1m2.595s
+sys	0m0.438s

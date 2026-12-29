@@ -1,0 +1,5 @@
+'FB.strategySafe' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+
+real	3m20.113s
+user	3m17.356s
+sys	0m1.811s
