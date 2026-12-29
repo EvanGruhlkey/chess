@@ -13,7 +13,7 @@ without exploring every reachable position?
 | ------------------------------ | --------------- |
 | [1×n](solutions/1xn/README.md) | 2/2             |
 | [2×n](solutions/2xn/README.md) | 4/4             |
-| [3×n](solutions/3xn/README.md) | 1/1             |
+| [3×n](solutions/3xn/README.md) | 2/2             |
 | [4×n](solutions/4xn/README.md) | 2/2             |
 | [5×n](solutions/5xn/README.md) | 1/1             |
 | ⋮                              | ⋮               |
@@ -42,6 +42,7 @@ Each player starts with a king and one additional piece.
 | Variant | Original Board | Outcome | Status |
 | --- | --- | --- | --- |
 | [Knight Court Chess](solutions/3xn/knight-court/README.md) | 3×3 | Draw | Proven |
+| [Vogel Chess](solutions/3xn/vogel/README.md) | 3×8 | Draw | Proven |
 
 ### 4×n Variants
 
