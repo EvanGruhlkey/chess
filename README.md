@@ -1,12 +1,13 @@
-## Is chess solvable?
+## Has chess been solved?
 
-As of now, only on smaller boards.
+Not yet.
 
-But how far can we go?
+But how far can we go with current technology?
 
 ## Solutions
 
-Can we determine the outcome of a game without exploring every reachable position?
+Can we determine the outcome of a game under perfect play
+without exploring every reachable position?
 
 | Board                          | Variants Proven |
 | ------------------------------ | --------------- |

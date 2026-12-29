@@ -1,0 +1,3 @@
+'Court.knightCourt' depends on axioms: [propext, Quot.sound]
+'Court.rc2' depends on axioms: [propext, Quot.sound]
+'Court.blackReplies' does not depend on any axioms
