@@ -16,16 +16,17 @@ Read the diagrams from left to right. Gold marks a move's destination and red ma
 
 Mehdi Mhalla and Frédéric Prost reported a forced win for White in 25 moves on their [Mini Chess Resolution](https://membres-lig.imag.fr/prost/MiniChessResolution/) page. We improve this upper bound to 16 moves and prove that it is optimal.
 
-Let $S$ be the starting position and $\operatorname{DTM}(S)$
-denote the distance to mate under optimal play, measured in plies.
+Let $S$ be the starting position and $\mathrm{DTM}(S)$ denote the
+distance to mate under optimal play, measured in plies.
 
 White can force checkmate within 31 plies. Black can prevent
-checkmate within 29 plies. Since White mates on an odd ply,
+checkmate through ply 29. Since White can only deliver checkmate
+on an odd ply,
 
 $$
-29 < \operatorname{DTM}(S) \leq 31
+29 < \mathrm{DTM}(S) \leq 31
 \quad\Longrightarrow\quad
-\boxed{\operatorname{DTM}(S)=31}.
+\boxed{\mathrm{DTM}(S)=31}.
 $$
 
 This proves that **1.d3 is optimal**. Other openings may be equally fast.
