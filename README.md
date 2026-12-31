@@ -1,11 +1,18 @@
 ## Has chess been solved?
 
 The game-theoretic value of standard chess remains unknown.
+However, smaller variants allow us to determine the outcome
+of a game under perfect play.
 
-We investigate smaller chess variants, establishing their
-game-theoretic values and, where possible, optimal mating distances.
+By
+considering positions in which at least one player follows
+an optimal strategy, we can establish the game-theoretic
+value of the initial position without exhaustively exploring
+the entire game tree.
 
-Some results are formally verified in Lean.
+Some proofs are formally verified in Lean. Where possible,
+we also determine the exact distance to mate (DTM).
+
 
 ## Solutions
 
