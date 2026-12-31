@@ -1,0 +1,8 @@
+import ReplaySound
+namespace D6_8_1_8_3_2
+def b := (child (child (child (child (child (rootB 6) 437 8) 306 1) 3275 11) 573 3) 1 2)
+def data := include_str "moves/D6_8_1_8_3_2.dat"
+theorem holds : SafeAt 10 b :=
+ Replay.sound (st := Replay.rebuild data b 10) (by decide) (by native_decide)
+#print axioms holds
+end D6_8_1_8_3_2

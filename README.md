@@ -1,8 +1,11 @@
 ## Has chess been solved?
 
-Not yet.
+The game-theoretic value of standard chess remains unknown.
 
-But how far can we go with current technology?
+We investigate smaller chess variants, establishing their
+game-theoretic values and, where possible, optimal mating distances.
+
+Some results are formally verified in Lean.
 
 ## Solutions
 
@@ -15,7 +18,7 @@ without exploring every reachable position?
 | [2×n](solutions/2xn/README.md) | 4/4             |
 | [3×n](solutions/3xn/README.md) | 2/2             |
 | [4×n](solutions/4xn/README.md) | 2/2             |
-| [5×n](solutions/5xn/README.md) | 1/1             |
+| [5×n](solutions/5xn/README.md) | 2/2             |
 | ⋮                              | ⋮               |
 | 8×n                            | 0               |
 
@@ -56,6 +59,7 @@ Each player starts with a king and one additional piece.
 | Variant | Original Board | Outcome | Status |
 | --- | --- | --- | --- |
 | [Baby Chess](solutions/5xn/baby-chess/README.md) | 5×5 | Draw | Proven |
+| [Mallett Chess](solutions/5xn/mallett/README.md) | 5×5 | White wins in 31 plies | Proven |
 
 Individual variants are solved for their specified starting positions.
 

@@ -1,0 +1,14 @@
+/moves/
+/strategy.hex
+/strategy.hex.tmp
+/unpack
+/*.olean
+/*.ilean
+/*.olean.*
+/*.so
+/Game.c
+/Defense.c
+/Fast.c
+/End.c
+/Replay.c
+/expand
